@@ -1,3 +1,4 @@
+洛谷上的函数与结构体题单
 #include<iostream>
 using namespace std;
 long long singleSum(int a[],int n,long long time)
