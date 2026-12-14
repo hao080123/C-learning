@@ -1,4 +1,5 @@
-/*#include<iostream>
+洛谷的排序题单
+#include<iostream>
 #include<algorithm>
 using namespace std;
 int main()
@@ -18,10 +19,10 @@ int main()
 		cout<<i<<" ";
 	}
 	return 0;
-}*/
+}
 
 
-/*#include<iostream>
+#include<iostream>
 #include<algorithm>
 using namespace std;
 int main()
@@ -34,8 +35,10 @@ int main()
 	for(int i=0;i<n;i++)
 	cout<<a[i]<<" ";
 	return 0;
-}*/
-/*#include<iostream>
+}
+
+
+#include<iostream>
 #include<algorithm>
 using namespace std;
 	int a[5000005];
@@ -47,10 +50,10 @@ int main()
 	nth_element(a,a+k,a+n);
 	cout<<a[k];
 	return 0;
-}*/
+}
 
 
-/*#include<iostream>
+#include<iostream>
 #include<algorithm>
 using namespace std;
 int main()
@@ -75,10 +78,10 @@ int main()
 	for(int i=0;i<t;i++)
 	cout<<b[i]<<" ";
 	return 0;
-}*/
+}
 
 
-/*#include<iostream>
+#include<iostream>
 #include<algorithm>
 using namespace std;
 struct Student{int c,m,e;int sum;int id;};
@@ -103,11 +106,11 @@ int main()
 	for(int i=1;i<=5;i++)
 	cout<<a[i].id<<" "<<a[i].sum<<endl;
 	return 0;
-	}*/
+	}
 
 
 
-/*#include<iostream>
+/#include<iostream>
 #include<string>
 using namespace std;
 struct A{
@@ -138,10 +141,10 @@ int main()
 	}
 	cout<<a[rev].id<<endl<<max;
     return 0;
-}*/
+}
 
 
-/*#include<iostream>
+#include<iostream>
 #include<algorithm>
 using namespace std;
 int main()
@@ -161,10 +164,10 @@ int main()
 	}
 	cout<<cnt;
 	return 0;
-}*/
+}
 
 
-/*#include<iostream>
+#include<iostream>
 using namespace std;
 int main()
 {
@@ -189,11 +192,11 @@ int main()
 	}
 	cout<<cnt;
 	return 0;
-}*/
+}
 
 
 
-/*#include<iostream>
+#include<iostream>
 using namespace std;
 int main()
 {
@@ -214,10 +217,10 @@ int main()
 	}
 	cout<<"Jolly";
 	return 0;
-}*/
+}
 
 
-/*#include<iostream>
+#include<iostream>
 #include<algorithm>
 using namespace std;
 struct A{
@@ -247,10 +250,10 @@ int main()
 		cout<<a[i].k<<" "<<a[i].s<<endl;
 	}
 	return 0;
-}*/
+}
 
 
-/*#include<iostream>
+#include<iostream>
 #include<algorithm>
 #include<cmath>
 #include<iomanip>
@@ -281,7 +284,7 @@ int main()
 	sum+=dis(a[i],a[i-1]);
 	cout<<fixed<<setprecision(3)<<sum;
 	return 0;
-}*/
+}
 
 
 
