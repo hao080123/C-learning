@@ -258,23 +258,23 @@ int main()
 	return 0;
 }
 //两数之和，输出下标
-//auto it = mp.find(k - x);
-//
-//if (it != mp.end())
-//{
-//	cout << it->second << " " << i;
-//	return 0;
-//}
-//
-//mp[x] = i;
-//
+auto it = mp.find(k - x);
+
+if (it != mp.end())
+{
+	cout << it->second << " " << i;
+	return 0;
+}
+
+mp[x] = i;
+
 //② 两数之和，统计数对数量
-//auto it = mp.find(k - x);
-//
-//if (it != mp.end())
-//cnt += it->second;
-//
-//mp[x]++;
+auto it = mp.find(k - x);
+
+if (it != mp.end())
+cnt += it->second;
+
+mp[x]++;
 
 
 
